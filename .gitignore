@@ -1,0 +1,38 @@
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+# Ignore virtual environments
+myenv/
+venv/
+.env/
+
+# Common temp files
+__pycache__/
+*.pyc
+.DS_Store
+
+
+# Ignore system and temporary files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter runtime files
+.jupyter/
+.profile
+
+# Ignore local data or outputs
+*.csv
+*.xlsx
+*.json
+*.log
+*.sqlite3
+/media/
+data/
+output/
